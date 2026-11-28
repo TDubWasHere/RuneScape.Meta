@@ -28,6 +28,7 @@ LEGEND
 
 # 2) Complete 📜 Children of The Sun
 > - Before going to GE Complete this quest in varrock square
+> - PreReq: Perilous Moons, Death on the Isle
 
 ---------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------
@@ -231,16 +232,16 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > [!IMPORTANT]
 > # 1: Complete 📜 Plague City <sup>(R4D Prereq)</sup>
 > - Access to ardougne Teleports
-> - Mining xp <sup>(The Knight's Sword Prereq)</sup>
+> - 2425 Mining xp <sup>(The Knight's Sword Prereq)</sup>
 > - [ ] Do not drop your gas mask when completed <sub>(you'll need it later)</sub>
 
 > [!IMPORTANT]
 > # 2: Complete 📜 The Knight's Sword
-> - Smithing xp <sup>(Tourist Trap Prereq)</sup>
+> - 12725 Smithing xp <sup>(Tourist Trap Prereq)</sup>
 
 > [!IMPORTANT]
 > # 3: Complete 📜 The Tourist Trap
-> - [ ] Use both 📊 lamps on Agility
+> - [ ] Use both 📊 lamps on Agility <sup>(Must use on either: Agility, fletching, smithing, or Thieving)</sup>
 > - When completed drop:<br>
 > 	-> keys<br>
 >   -> dart<br>
@@ -249,8 +250,9 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 
 > [!IMPORTANT]
 > # 4: Complete 📜 The Grand Tree
-> - Agility XP
-> - Attack xp (18,400)
+> - 7,900 Agility XP
+> - 18,400 Attack XP
+> - 2,150 Magic XP
 > - [ ] Teleport to Ardy then run south west to gnome strongold
 > - [ ] Alternatively go to GE then northeast to use Spirit Tree Travel
 > - When completed drop:<br>
@@ -265,7 +267,7 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 
 > [!IMPORTANT]
 > # 6: Complete 📜 Client of Kourend <sup>(Depths of Despair prereq)</sup>
-> - Slayer XP <sup>(Animal Magnetism Prereq)</sup>
+> - 1,000 Slayer XP [x2 500 xp lamps] <sup>(Animal Magnetism Prereq)</sup>
 > - [ ] Teleport to fally<Br>
 >	-> Bank at west bank<br>
 >	-> south to port<br>
@@ -274,7 +276,7 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 
 > [!IMPORTANT]
 > # 6: Complete 📜 The Depths of Despair <sup>(RfD prereq)</sup>
-> - Agility XP
+> - 1,500 Agility XP
 > - [ ] Gear up with best ranged
 > - [ ] grab tele tabs
 > - [ ] 4 food
@@ -297,6 +299,7 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > - [ ] Teleport to falador and run north through members gate
 > - [ ] **Complete 📜 Druidic Ritual**
 > - [ ] **Complete 📜 Witch's House**
+> 	- 6000 HP XP
 > - [ ] When completed drop:<br>
 >	-> any extra cheese left<br>
 >	-> diary<br>
@@ -363,7 +366,8 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 
 > [!IMPORTANT]
 > # 13: Complete 📜 Troll Romance
-> - Agility XP
+> - 8,000 Agility XP
+> - 4,000 Strength XP
 > - [ ] Bring food for this quest
 
 > [!IMPORTANT]
@@ -380,9 +384,9 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 
 > [!IMPORTANT]
 > # 16: Complete 📜 Death on the Isle
-> - Agility xp
-> - Crafting xp <sup>(Animal Magnetism & Lost City Prereq)</sup>
-> - Thieving XP <sup>(DT1 Prereq)</sup>
+> - 7,500 Agility xp
+> - 5,000 Crafting xp <sup>(Animal Magnetism & Lost City Prereq)</sup>
+> - 10,000 Thieving XP <sup>(DT1 Prereq)</sup>
 
 > [!IMPORTANT]
 > # 17: Complete 📜 The Fued
