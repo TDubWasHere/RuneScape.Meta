@@ -10,6 +10,14 @@ EDITING/CONTENT CREATION NOTES
 
 	P2P - sailing quest troubled tortugans:
 		>> cool cut scene of a ship coming in at the step where you sail to the island AFTER getting the turtle shield
+
+
+	P2P QUEST: a porcine of interest
+		-> AFTER talking to sara in south falador:
+			-> you use a rope on the strange hole
+				-> this cut scene you are all mangled on the floor
+
+
 ```
 	
 	
