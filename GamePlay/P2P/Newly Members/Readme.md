@@ -240,7 +240,11 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > - 12725 Smithing xp <sup>(Tourist Trap Prereq)</sup>
 
 > [!IMPORTANT]
-> # 3: Complete 📜 The Tourist Trap
+> # 3: 📊 Get 10 Fletching <sup>(Tourist Trap prereq)</sup>
+> - [ ] make shafts to level 10 (logs + knife)
+
+> [!IMPORTANT]
+> # 4: Complete 📜 The Tourist Trap
 > - [ ] Use both 📊 lamps on Agility <sup>(Must use on either: Agility, fletching, smithing, or Thieving)</sup>
 > - When completed drop:<br>
 > 	-> keys<br>
@@ -249,7 +253,7 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 >   -> slave gear
 
 > [!IMPORTANT]
-> # 4: Complete 📜 The Grand Tree
+> # 5: Complete 📜 The Grand Tree
 > - 7,900 Agility XP
 > - 18,400 Attack XP
 > - 2,150 Magic XP
@@ -261,12 +265,12 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 >   -> key
 
 > [!IMPORTANT]
-> # 5: Start 📜 The Eyes of Glouphrie
+> # 6: Start 📜 The Eyes of Glouphrie
 > - You don't need any items we are only starting the quest
 > - [ ] Enter the cave and start the quest until the quest wants you to talk to Hazelmere in Yanille, then move onto next quests
 
 > [!IMPORTANT]
-> # 6: Complete 📜 Client of Kourend <sup>(Depths of Despair prereq)</sup>
+> # 7: Complete 📜 Client of Kourend <sup>(Depths of Despair prereq)</sup>
 > - 1,000 Slayer XP [x2 500 xp lamps] <sup>(Animal Magnetism Prereq)</sup>
 > - [ ] Teleport to fally<Br>
 >	-> Bank at west bank<br>
@@ -275,7 +279,7 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > 	-> broken glass
 
 > [!IMPORTANT]
-> # 6: Complete 📜 The Depths of Despair <sup>(RfD prereq)</sup>
+> # 8: Complete 📜 The Depths of Despair <sup>(RfD prereq)</sup>
 > - 1,500 Agility XP
 > - [ ] Gear up with best ranged
 > - [ ] grab tele tabs
@@ -285,7 +289,7 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > 	-> book
 
 > [!IMPORTANT]
-> # 7: 📜 Druidic Ritual & 📜 Witch's House <sup>(R4d Prereq)</sup>
+> # 9: 📜 Druidic Ritual & 📜 Witch's House <sup>(R4d Prereq)</sup>
 > - [ ] Bring in your inventory:
 > 	- x2 falador teleport
 >   - x2 camelot teleport
@@ -307,7 +311,7 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 
 
 > [!IMPORTANT]
-> # 8: Combining a few Quest in one for tons of XP and prereqs
+> # 10: Combining a few Quest in one for tons of XP and prereqs
 > - [ ] Use Camelot teleport and run west to seers bank
 > - [ ] Equip best ranged gear be prepared for combat
 > - [ ] Bring in your inventory:<br>
@@ -344,57 +348,57 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 >	- pebble
 
 > [!IMPORTANT]
-> # 9: Complete 📜 Tree Gnome Village <sup>(Monkey Madness Prereq)</sup>
+> # 11: Complete 📜 Tree Gnome Village <sup>(Monkey Madness Prereq)</sup>
 > - Unlocks spirit trees for navigation
 > - Good Attack XP (11,450)
 
 > [!IMPORTANT]
-> # 10: Complete 📜 Dwarf Cannon
+> # 12: Complete 📜 Dwarf Cannon
 > - Unlocks Cannon
 > - Crafting xp <sup>(Animal Magnetism & Lost City Prereq)</sup>
 
 > [!IMPORTANT]
-> # 11: Complete 📜 Death Plateau <sup>(R4D Prereq)</sup>
+> # 13: Complete 📜 Death Plateau <sup>(R4D Prereq)</sup>
 > - Unlocks Climbing Boots, best in slot cheap boots 
 
 > [!IMPORTANT]
-> # 12: Complete 📜 Troll Stronghold <sup>(DT1 Prereq)</sup>
+> # 14: Complete 📜 Troll Stronghold <sup>(DT1 Prereq)</sup>
 > - Unlocks access to Godwars
 > - Troll romance prereq
 > - [ ] Make sure you **keep**:<br>
 >	- Glarial's Pebble
 
 > [!IMPORTANT]
-> # 13: Complete 📜 Troll Romance
+> # 15: Complete 📜 Troll Romance
 > - 8,000 Agility XP
 > - 4,000 Strength XP
 > - [ ] Bring food for this quest
 
 > [!IMPORTANT]
-> # 14: Complete 📜 Gertrude's Cat <sup>(R4D Prereq)</sup>
+> # 16: Complete 📜 Gertrude's Cat <sup>(R4D Prereq)</sup>
 > - Woodcutting xp <sup>(Animal Magnatism & Lost City Prereq)</sup>
 > - NOTE Start growing a cat for future quest
 > 	- West varrock talk to Gertrude in her house
 >   - Give your cat raw sardines to keep it fed  
 
 > [!CAUTION]
-> # 15: Complete 📜 Priest in peril <sup>(Animal magnetism & R4D Prereq)</sup>
+> # 17: Complete 📜 Priest in peril <sup>(Animal magnetism & R4D Prereq)</sup>
 > - **WARNING** Gives 1406 Prayer XP
 
 
 > [!IMPORTANT]
-> # 16: Complete 📜 Death on the Isle
+> # 18: Complete 📜 Death on the Isle
 > - 7,500 Agility xp
 > - 5,000 Crafting xp <sup>(Animal Magnetism & Lost City Prereq)</sup>
 > - 10,000 Thieving XP <sup>(DT1 Prereq)</sup>
 
 > [!IMPORTANT]
-> # 17: Complete 📜 The Fued
+> # 19: Complete 📜 The Fued
 > - Thieving XP <sup>(DT1 Prereq)</sup>
 > - [ ] Collect x4 Camel dung for future quests <sup>bring x4 empty bucket</sup>
 
 > [!IMPORTANT]
-> # 18: 📊 Get 19 Crafting
+> # 20: 📊 Get 19 Crafting
 > - [ ] make one leather boot
 > - [ ] make cowls to level 11
 > - [ ] make vambraces till 14
@@ -402,7 +406,7 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > - [ ] make chaps till 26
 
 > [!IMPORTANT]
-> # 19: 📊 Get 50 Firemaking
+> # 21: 📊 Get 50 Firemaking
 > - [ ] burn normal logs 		[to lvl 15]
 > - [ ] burn 175 oak logs       [to lvl 29]
 > - [ ] burn 100 willow logs 	[to lvl 35]
@@ -411,35 +415,31 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > - [ ] burn 250 maple		    [to lvl 50]
 
 > [!IMPORTANT]
-> # 20: Complete 📜 The Giant Dwarf
+> # 22: Complete 📜 The Giant Dwarf
 > - Crafting XP <sup>(Animal Magnetism & Lost City Prereq)</sup>
 
 > [!IMPORTANT]
-> # 21: Complete 📜 Tears of Guthix
+> # 23: Complete 📜 Tears of Guthix
 > - Crafting XP <sup>(Animal Magnetism & Lost City Prereq)</sup>
 > - Access to tears minigame which gives free xp to lowest stat
 > - [ ] Start doing this minigame once a week<sup> (use games necklace to teleport)</sup>
 
 > [!IMPORTANT]
-> # 22: Complete 📜 Ribbiting Tale of Lily Pad 
+> # 24: Complete 📜 Ribbiting Tale of Lily Pad 
 > - Woodcutting XP <sup>(Animal Magnetism & Lost City Prereq)</sup>
 > - [ ] Withdraw black axe
 > - [ ] withdraw 3 sardines
 > - [ ] Chop down normal trees to 15 WC right before talking to Marcellus
 
 > [!IMPORTANT]
-> # 23: Complete 📜 Icthlarin's Little Helper
+> # 25: Complete 📜 Icthlarin's Little Helper
 > - Woodcutting XP <sup>(Animal Magnetism & Lost City Prereq)</sup>
 > - Agility XP
 > - [ ] Withdraw Bag of Salt
 > - [ ] Withdraw Linen
 
 > [!IMPORTANT]
-> # 24: 📊 Get 10 Fletching
-> - [ ] make shafts to level 10 (logs + knife)
-
-> [!IMPORTANT]
-> # 25: 📊 Get 35 Woodcutting <sup>(Animal Magnetism & Lost City Prereq)</sup>
+> # 26: 📊 Get 35 Woodcutting <sup>(Animal Magnetism & Lost City Prereq)</sup>
 > - [ ] cut oak logs till level 35
 > 	- TODO figure out where some good locations are
 > - [ ] Withdraw all axes so you automatically use the best axe<br>
@@ -448,17 +448,17 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 >	- adamant axe<br>
 
 > [!IMPORTANT]
-> # 26: Complete 📜 Porcine of Interest
+> # 27: Complete 📜 Porcine of Interest
 > - Slayer xp <sup>(Animal Magnetism Prereq)</sup>
 
 > [!IMPORTANT]
-> # 27: Natural History Quiz 
+> # 28: Natural History Quiz 
 > - Slayer xp <sup>(Animal Magnetism Prereq)</sup>
 > - [Runelite has a helper](https://oldschool.runescape.wiki/w/Natural_history_quiz)
 > - Located in Varrock Museum (north of the east bank)
 
 > [!IMPORTANT]
-> # 28: Complete 📜 Daddy's Home
+> # 29: Complete 📜 Daddy's Home
 > - Construction xp <sup>(MM2 & Peril Moons prereq)</sup>
 > - [ ] Bring with you:<br>
 >	- x10 planks<br>
@@ -468,7 +468,7 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 >	- x1 saw
 
 > [!IMPORTANT]
-> # 29: 📜 Animal Magnetism & Nature Spirit
+> # 30: 📜 Animal Magnetism & Nature Spirit
 > - Unlocks Accumulator
 > - For x20 Eco-tokens bring in your invy:
 > 	- [ ] x4 Bones
@@ -479,42 +479,42 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > - [ ] Immediately after Resume & **Complete 📜 Animal Magnetism**
 
 > [!IMPORTANT]
-> # 30: Alfred Grimhand's Barcrawl <sup>(Horror from the deep Prereq)</sup>
+> # 31: Alfred Grimhand's Barcrawl <sup>(Horror from the deep Prereq)</sup>
 > - https://oldschool.runescape.wiki/w/Alfred_Grimhand%27s_Barcrawl#mapFullscreen
 > - There is a RuneLite quest help for this, search barcrawl
 
 > [!IMPORTANT]
-> # 31: Complete 📜 Horror from the Deep <sup>(R4D Prereq)</sup>
+> # 32: Complete 📜 Horror from the Deep <sup>(R4D Prereq)</sup>
 > - Unlocks godbook for mage bonus
 
 > [!IMPORTANT]
-> # 32: Complete 📜 Murder Mystery <sup>(R4D Prereq)</sup>
+> # 33: Complete 📜 Murder Mystery <sup>(R4D Prereq)</sup>
 > - Crafting XP <sup>(Lost City Prereq)</sup>
 
 > [!CAUTION]
-> # 33: Resume & Complete 📜 Nature Spirit <sup>(R4D Prereq)</sup>
+> # 34: Resume & Complete 📜 Nature Spirit <sup>(R4D Prereq)</sup>
 > - [WARNING] Gives 2k def xp
 > - Crafting xp <sup>(Lost City Prereq)</sup>
 
 > [!IMPORTANT]
-> # 34: Complete 📜 Haunted Mine
+> # 35: Complete 📜 Haunted Mine
 > - Strength xp (22,000)
 > - [ ] Use Mort'tron teleport to start quest
 
 > [!CAUTION]
-> # 35: Complete 📜 Dragon Slayer <sup>(R4D Prereq)</sup>
+> # 36: Complete 📜 Dragon Slayer <sup>(R4D Prereq)</sup>
 > - WARNING gives 18k def xp
 > - Ability to wear rune pl8 and dragonhide body
 > - Ability to be assigned Slayer Tasks for slayer skill
 
 > [!IMPORTANT]
-> # 36: Complete 📜 The Golem
+> # 37: Complete 📜 The Golem
 > - Crafting XP <sup>(Lost City Prereq)</sup>
 > - Thieving XP <sup>(R4D Prereq)</sup>
 > - [ ] Use Necklace of Passage teleport "Eagle's Eyrie"
 
 > [!IMPORTANT]
-> # 37: Complete 📜 Lost City <sup>(R4D Prereq)</sup>
+> # 38: Complete 📜 Lost City <sup>(R4D Prereq)</sup>
 > - Unlocks ability to wield Dragon Weapons
 > - [ ] When you are told to bank everything:<Br>
 > 	- Add food to your invy (you will fight monsters with no armor)<br>
@@ -522,11 +522,11 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > - [ ] After you kill the spirit , chop down the tree and get **4 dramen branches** which we will use for future quests <sup>(RFD & MM2)</sup>
 
 > [!IMPORTANT]
-> # 38: Complete 📜 Fairytale I
+> # 39: Complete 📜 Fairytale I
 > - prereq to unlock fairyrings
 
 > [!IMPORTANT]
-> # 39: Start 📜 Fairytale II
+> # 40: Start 📜 Fairytale II
 > - unlocks fairyrings
 > - You do not have to complete this quest, nor do you need the skill requirements to start
 > - [ ] Do the first XXX steps to unlock fairyrings<br>
@@ -540,14 +540,14 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 
 
 > [!IMPORTANT]
-> # 40: Complete 📜 Sea slug
+> # 41: Complete 📜 Sea slug
 > - Fishing xp <sup>(fishing contest prereq)</sup>
 
 > [!IMPORTANT]
-> # 41: Complete 📜 Fishing Contest <sup>(R4D Prereq)</sup>
+> # 42: Complete 📜 Fishing Contest <sup>(R4D Prereq)</sup>
 
 > [!IMPORTANT]
-> # 42: Complete 📜 Big Chompy Bird Hunting <sup>(R4D Prereq)</sup>
+> # 43: Complete 📜 Big Chompy Bird Hunting <sup>(R4D Prereq)</sup>
 > - [ ] Use all 14 wolf bones for arrow tips
 > - [ ] Make ~50 arrows
 > - [ ] Make sure you **keep**:<br>
@@ -556,14 +556,14 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > 	- arrows
 
 > [!IMPORTANT]
-> # 43: Complete 📜 BioHazard <sup>(R4D Prereq)</sup>
+> # 44: Complete 📜 BioHazard <sup>(R4D Prereq)</sup>
 
 > [!IMPORTANT]
-> # 44: Complete 📜 Underground Pass <sup>(R4D Prereq)</sup>
+> # 46: Complete 📜 Underground Pass <sup>(R4D Prereq)</sup>
 > - Agility xp
 
 > [!IMPORTANT]
-> # 45: 📊 Get 52 Agility
+> # 47: 📊 Get 52 Agility
 > <sup>Once you are 52 you can start doing [wilderness agility masses](https://github.com/TDubWasHere/RuneScape.Meta/blob/main/GamePlay/P2P/Money%20Makers/Readme.md#wilderness-agility-course-massing) inside `agility fc` chat-channel</sup>
 > - ~2 hours and 15 minutes
 > - [ ] Go to Brimhaven Agility Course <sup>Karmja glory teleport then west</sup>
@@ -574,27 +574,27 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 > 	- [ ] Spinning Trap <sup>fallback if no spike trap</sup>
 
 > [!IMPORTANT]
-> # 46: Complete 📜 Shadow of the Storm <sup>(R4D Prereq)</sup>
+> # 48: Complete 📜 Shadow of the Storm <sup>(R4D Prereq)</sup>
 > - [ ] Bring x2 Waterskins
 > - [ ] when you go past alkarid bank start this quest by talking to Father Reen who is at the bank in al karihd
 
 > [!IMPORTANT]
-> # 47: Complete 📜 The Dig Site <sup>(R4D & DT1 Prereq)</sup>
+> # 49: Complete 📜 The Dig Site <sup>(R4D & DT1 Prereq)</sup>
 
 > [!IMPORTANT]
-> # 48: 📊 Get 48 Thieving
+> # 50: 📊 Get 48 Thieving
 > - steal from the Hosidius fruit stalls <sup>by woodcutting guild</sup>
 >	- [ ] Use skills necklace tele
 > 	- [ ] Stay at one stall, drop your item immediately, wait for respond 
 
 > [!IMPORTANT]
-> # 49: Complete 📜 Temple of Ikov <sup>(R4D Prereq)</sup>
+> # 51: Complete 📜 Temple of Ikov <sup>(R4D Prereq)</sup>
 > - [ ] Do NOT bring energy potions, you need food
 > - [ ] After getting boots of lightness remove candle and tinderbox from inventory and get more food
 > - [ ] Bring magic shortbow and rune arrows w\ boots of lightness into temple
 
 > [!IMPORTANT]
-> # 50: Start 📜 RFD <sup>(Recipe For Disaster R4D)</sup>
+> # 52: Start 📜 RFD <sup>(Recipe For Disaster R4D)</sup>
 > - Complete the subquests in this order:
 > 	- [ ] **Complete 📜 Mountain Dwarf**
 > 	- [ ] **Complete 📜 Pirate Pete**<br>
@@ -647,6 +647,8 @@ Goal of these quests is to work towards completing Recipe For Disaster, Lost Cit
 ---------------------------------------------------------------------------------------------
 .<br>
 .<br>
+
+LOOT KEYS: 1,000,000 GP (one-time fee) to an NPC named Skully at Ferox Enclave. (near the bank chest)
 .<br>
 .<br>
 .<br>
