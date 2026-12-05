@@ -45,4 +45,20 @@ NEED TO ADD:
 
 
 
+	-> ability to add HP level to player name above head (player indicator)
+	-> ability to add time seen above player head (player indicator)
+	
+	-> if person is added as friend
+		-> auto track time no matter what
+	
+	player indicators:
+		-> add friends chat ranks to minimap
+	
+	
+	
+	create: EventAuditor
+		player indicator
+		entityhider
+		group attendance
+
 ```
