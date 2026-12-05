@@ -213,3 +213,33 @@
 	-> switch spots @ 80 sailing
 	-> do upgrades @ XX
 ```
+
+
+```
+	>> camphor hull
+			>> camphor mast and canvas sails
+				x15 Camphor logs
+				x60 Adamantite nails
+				x10 Bolt of canvas
+			>> camphor cargo hold
+				x8 Camphor planks
+				x32 Adamantite nails
+				x3 Lead bars
+			>> adamant cannon x2
+				x4 Camphor planks
+				x16 Adamantite nails
+				x8 Adamantite bars
+			>> Recruit Jobless Jim
+				-> Travel to Port Khazard (Ardougne teleport then run south)
+				-> Enter the building with the anvil.
+				-> Talk to Jittery Jim and recruit him.	
+		
+		
+	TOTAL
+	x15 Camphor logs
+	x16 Camphor planks
+	x124 Adamantite nails
+	x16 Adamantite bars
+	x10 Bolt of canvas
+	x3 Lead bars
+```
